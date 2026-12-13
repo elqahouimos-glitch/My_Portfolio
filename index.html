@@ -21,26 +21,50 @@
       <div class="nav-container">
         <!-- شعار المطور بألوان HTML و CSS -->
         <a href="#" class="nav-logo">
-          <span class="html-color">&lt;</span>ELAROUUI<span class="css-color">/&gt;</span>
+          <span class="html-color">&lt;</span>ELAROUUI<span class="css-color"
+            >/&gt;</span
+          >
         </a>
 
         <!-- روابط التنقل السريعة بين أقسام البورتفوليو -->
         <ul class="nav-links" id="navLinks">
-          <li><a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+          <li>
+            <a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+          </li>
           <li><a href="#about" data-ar="من أنا" data-en="About">من أنا</a></li>
-          <li><a href="#projects" data-ar="أعمالي" data-en="Projects">أعمالي</a></li>
-          <li><a href="#contact" data-ar="تواصل معي" data-en="Contact">تواصل معي</a></li>
+          <li>
+            <a href="#projects" data-ar="أعمالي" data-en="Projects">أعمالي</a>
+          </li>
+          <li>
+            <a href="#contact" data-ar="تواصل معي" data-en="Contact"
+              >تواصل معي</a
+            >
+          </li>
         </ul>
 
         <!-- حاوية أزرار التحكم (الوضع الليلي/النهاري + تبديل اللغة + زر قائمة الهاتف) -->
         <div class="nav-controls">
-          <button id="themeToggleBtn" class="theme-btn" onclick="toggleTheme()" title="تبديل المظهر">
+          <button
+            id="themeToggleBtn"
+            class="theme-btn"
+            onclick="toggleTheme()"
+            title="تبديل المظهر"
+          >
             ☀️
           </button>
-          <button id="langToggleBtn" class="lang-btn" onclick="toggleLanguage()">
+          <button
+            id="langToggleBtn"
+            class="lang-btn"
+            onclick="toggleLanguage()"
+          >
             🌐 English
           </button>
-          <button id="menuToggleBtn" class="menu-btn" onclick="toggleMobileMenu()" title="القائمة">
+          <button
+            id="menuToggleBtn"
+            class="menu-btn"
+            onclick="toggleMobileMenu()"
+            title="القائمة"
+          >
             ☰
           </button>
         </div>
@@ -71,7 +95,11 @@
             </span>
 
             <span class="specialty-box">
-              <span class="css-color" data-ar="مطور واجهات أمامية" data-en="Web Developer">
+              <span
+                class="css-color"
+                data-ar="مطور واجهات أمامية"
+                data-en="Web Developer"
+              >
                 مطور واجهات أمامية
               </span>
               <br />
@@ -116,7 +144,11 @@
         <div class="hero-visual">
           <div class="profile-wrapper">
             <!-- تأكد من وجود الصورة في مجلد images باسم profile.png -->
-            <img src="images/profile.png" alt="ELAROUUI Profile" class="profile-img" />
+            <img
+              src="images/profile.png"
+              alt="ELAROUUI Profile"
+              class="profile-img"
+            />
           </div>
 
           <div class="code-card-preview">
@@ -125,7 +157,9 @@
               <span class="dot yellow"></span>
               <span class="dot green"></span>
             </div>
-            <pre class="hero-code"><code><span class="html-color">&lt;developer</span> <span class="css-color">name</span>="ELAROUUI"<span class="html-color">&gt;</span>
+            <pre
+              class="hero-code"
+            ><code><span class="html-color">&lt;developer</span> <span class="css-color">name</span>="ELAROUUI"<span class="html-color">&gt;</span>
   <span class="html-color">&lt;skills&gt;</span>
     <span class="tag-item">HTML5</span> • <span class="tag-item">CSS3</span> • <span class="tag-item">JavaScript</span>
   <span class="html-color">&lt;/skills&gt;</span>
@@ -133,7 +167,7 @@
 <span class="html-color">&lt;/developer&gt;</span></code></pre>
           </div>
         </div>
-      </div> <!-- نهاية hero-container (تم حذف الوسوم الزائدة هنا) -->
+      </div>
     </header>
 
     <!-- =========================================================
@@ -143,13 +177,17 @@
       <div class="container">
         <h2 class="section-title">
           <span class="html-color">&lt;</span>
-          <span data-ar="من أنا ومهاراتي" data-en="About Me & Skills">من أنا ومهاراتي</span>
+          <span data-ar="من أنا ومهاراتي" data-en="About Me & Skills"
+            >من أنا ومهاراتي</span
+          >
           <span class="css-color">/&gt;</span>
         </h2>
 
-        <!-- محتوى القسم (يمكنك تعديله لاحقاً) -->
         <div class="about-content">
-          <p data-ar="مطور واجهات أمامية شغوف ببناء تجارب مستخدم سلسة وتصاميم متجاوبة." data-en="Passionate Front-End Developer building smooth user experiences and responsive designs.">
+          <p
+            data-ar="مطور واجهات أمامية شغوف ببناء تجارب مستخدم سلسة وتصاميم متجاوبة."
+            data-en="Passionate Front-End Developer building smooth user experiences and responsive designs."
+          >
             مطور واجهات أمامية شغوف ببناء تجارب مستخدم سلسة وتصاميم متجاوبة.
           </p>
         </div>
@@ -166,45 +204,101 @@
           <span data-ar="أعمالي" data-en="Projects">أعمالي</span>
           <span class="css-color">/&gt;</span>
         </h2>
-       <div class="projects-grid">
-  <!-- 1. بطاقة مكتبة الأكواد -->
-  <div class="project-card">
-    <h3>مكتبة الأكواد (Code Library ELAROUUI)</h3>
-    <p>منصة تفاعلية تضم 21 مكوناً برمجياً وأوامر طرفية مع تلوين الأكواد بأسلوب VS Code، بحث فوري، ونسخ بضغطة زر.</p>
-    <div class="project-buttons">
-      <!-- زر المعاينة الحية (GitHub Pages) -->
-      <a href="https://YOUR_USERNAME.github.io/Code_Library/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">معاينة حية</a>
-      <!-- زر الكود المصدري -->
-      <a href="https://elqahouimos-glitch.github.io/Code_Library/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">الكود المصدري</a>
-    </div>
-  </div>
 
-  <!-- 2. بطاقة نظام حضور وانصراف الموظفين -->
-  <div class="project-card">
-    <span class="tech-tag">Excel • Visual Basic (VBA) • UI</span>
-    <h3>نظام حضور وانصراف الموظفين (Excel VBA)</h3>
-    <p>تطبيق إكسل تفاعلي مبرمج بلغة VBA لإدارة شؤون الموظفين وتتبع الحضور والغياب شهرياً، مزود بواجهة إدخال عصرية وحماية تلقائية لأيام العطلة الأسبوعية.</p>
-    <div class="project-buttons">
-      <!-- رابط مستودع مشروع الإكسل على GitHub -->
-      <a href="https://elqahouimos-glitch.github.io/Excel_Attendance/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">استعراض وتحميل التطبيق</a>
-    </div>
-  </div>
+        <div class="projects-grid">
+          <!-- 1. بطاقة مكتبة الأكواد -->
+          <div class="project-card">
+            <h3>مكتبة الأكواد (Code Library ELAROUUI)</h3>
+            <p>
+              منصة تفاعلية تضم 21 مكوناً برمجياً وأوامر طرفية مع تلوين الأكواد
+              بأسلوب VS Code، بحث فوري، ونسخ بضغطة زر.
+            </p>
+            <div class="project-buttons">
+              <!-- زر المعاينة الحية (الموقع المباشر) -->
+              <a
+                href="https://elqahouimos-glitch.github.io/Code_Library/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+                data-ar="معاينة حية"
+                data-en="Live Demo"
+                >معاينة حية</a
+              >
+              <!-- زر الكود المصدري (مستودع GitHub) -->
+              <a
+                href="https://github.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+                data-ar="الكود المصدري"
+                data-en="Source Code"
+                >الكود المصدري</a
+              >
+            </div>
+          </div>
 
-  <!-- 3. بطاقة منصة أكاديمية العروي -->
-  <div class="project-card">
-    <h3>منصة أكاديمية العروي (Acad_Elaroui)</h3>
-    <p>موقع تعليمي متجاوب مصمم لتنظيم الدروس والمحتوى الأكاديمي بواجهة مستخدم بسيطة وسهلة التصفح على جميع الأجهزة.</p>
-    <div class="project-buttons">
-      <!-- رابط مستودع Acad_Elaroui على GitHub -->
-      <a href="https://elqahouimos-glitch.github.io/Acad_Elaroui/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">الكود المصدري</a>
-    </div>
-  </div>
-</div>
+          <!-- 2. بطاقة نظام حضور وانصراف الموظفين -->
+          <div class="project-card">
+            <span class="tech-tag">Excel • Visual Basic (VBA) • UI</span>
+            <h3>نظام حضور وانصراف الموظفين (Excel VBA)</h3>
+            <p>
+              تطبيق إكسل تفاعلي مبرمج بلغة VBA لإدارة شؤون الموظفين وتتبع الحضور
+              والغياب شهرياً، مزود بواجهة إدخال عصرية وحماية تلقائية لأيام
+              العطلة الأسبوعية.
+            </p>
+            <div class="project-buttons">
+              <!-- رابط مستودع مشروع الإكسل على GitHub -->
+              <a
+                href="https://github.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+                data-ar="استعراض وتحميل التطبيق"
+                data-en="View & Download"
+                >استعراض وتحميل التطبيق</a
+              >
+            </div>
+          </div>
 
-
+          <!-- 3. بطاقة منصة أكاديمية العروي -->
+          <div class="project-card">
+            <h3>منصة أكاديمية العروي (Acad_Elaroui)</h3>
+            <p>
+              موقع تعليمي متجاوب مصمم لتنظيم الدروس والمحتوى الأكاديمي بواجهة
+              مستخدم بسيطة وسهلة التصفح على جميع الأجهزة.
+            </p>
+            <div class="project-buttons">
+              <!-- رابط مستودع Acad_Elaroui على GitHub -->
+              <a
+                href="https://github.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+                data-ar="الكود المصدري"
+                data-en="Source Code"
+                >الكود المصدري</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- ربط ملف الجافاسكريبت لتشغيل الأزرار (تأكد من وجود ملف script.js) -->
+    <!-- =========================================================
+         5. قسم التواصل (Contact Section)
+         ========================================================= -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">
+          <span class="html-color">&lt;</span>
+          <span data-ar="تواصل معي" data-en="Contact">تواصل معي</span>
+          <span class="css-color">/&gt;</span>
+        </h2>
+        <!-- يمكنك إضافة روابط التواصل هنا -->
+      </div>
+    </section>
+
+    <!-- ربط ملف الجافاسكريبت -->
     <script src="script.js"></script>
   </body>
 </html>
