@@ -950,6 +950,25 @@ body.light-mode .code-card-preview {
     /* تقليل المسافة بين البطاقات. */
     gap: 16px;
   }
+/* تنسيق الحاوية لتوزيع البطاقات كشبكة متجاوبة */
+.projects-grid {
+  display: grid;
+  /* يضع البطاقات بجانب بعضها بحد أدنى 300px لكل بطاقة */
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px; /* مسافة فاصلة بين البطاقات تمنع تلامسها */
+  align-items: stretch; /* يجعل جميع البطاقات في نفس الصف بنفس الارتفاع */
+}
+
+/* تنسيق كل بطاقة على حدة */
+.project-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* يدفع الأزرار لأسفل البطاقة دائماً */
+  padding: 24px;
+  border-radius: 12px;
+  overflow: hidden; /* يمنع خروج أي عنصر خارج إطار البطاقة */
+  box-sizing: border-box;
+}
 
   /* عرض المشاريع في عمودين على الهاتف متوسط العرض. */
   .projects-grid {
