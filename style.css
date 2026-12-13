@@ -1208,3 +1208,21 @@ body.light-mode .code-card-preview {
   font-size: 0.95rem;
   font-weight: bold;
 }
+/* توحيد محاذاة العناوين والأوصاف داخل البطاقات */
+.project-card h3 {
+  margin-bottom: 12px;
+  min-height: 55px; /* يضمن بداية الفقرات على نفس الخط الأفقي */
+}
+
+.project-card p {
+  flex-grow: 1; /* يجعل الفقرة تأخذ المساحة المتاحة لتثبيت الأزرار بالأسفل */
+  margin-bottom: 20px;
+}
+
+/* تنسيق شارة التقنيات أعلى البطاقة الوسطى */
+.tech-tag {
+  display: inline-block;
+  font-size: 0.85rem;
+  color: #38bdf8;
+  margin-bottom: 8px;
+}
