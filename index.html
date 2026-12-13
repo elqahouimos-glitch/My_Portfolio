@@ -8,60 +8,44 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- عنوان الصفحة في المتصفح -->
     <title>ELAROUUI | Front-End Developer</title>
-    <!-- ربط ملف التنسيقات الخارجي (تأكد أن اسمه style.css وبجانب index.html) -->
+    <!-- ربط ملف التنسيقات الخارجي -->
     <link rel="stylesheet" href="style.css" />
   </head>
 
   <body>
     <!-- =========================================================
-         1. شريط التنقل العلوي (Navbar) مع زر تبديل اللغة
-         ========================================================= -->
-    <!-- حاوية أزرار التحكم (الوضع الليلي/النهاري + تبديل اللغة) -->
-       <!-- =========================================================
-         شريط التنقل العلوي المسترجع (Navbar)
+         1. شريط التنقل العلوي (Navbar)
          ========================================================= -->
     <nav class="navbar">
-        <!-- حاوية تنظيم عناصر شريط التنقل أفقياً -->
-        <div class="nav-container">
-            <!-- شعار المطور بألوان HTML و CSS -->
-            <a href="#" class="nav-logo">
-                <!-- وسم برمجي بلون HTML البرتقالي -->
-                <span class="html-color">&lt;</span>ELAROUUI<span class="css-color">/&gt;</span>
-            </a>
+      <!-- حاوية تنظيم عناصر شريط التنقل أفقياً -->
+      <div class="nav-container">
+        <!-- شعار المطور بألوان HTML و CSS -->
+        <a href="#" class="nav-logo">
+          <span class="html-color">&lt;</span>ELAROUUI<span class="css-color">/&gt;</span>
+        </a>
 
-            <!-- روابط التنقل السريعة بين أقسام البورتفوليو -->
-            <ul class="nav-links">
-                <!-- رابط قسم البداية -->
-                <li><a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
-                <!-- رابط قسم من أنا -->
-                <li><a href="#about" data-ar="من أنا" data-en="About">من أنا</a></li>
-                <!-- رابط قسم المشاريع -->
-                <li><a href="#projects" data-ar="أعمالي" data-en="Projects">أعمالي</a></li>
-                <!-- رابط قسم التواصل -->
-                <li><a href="#contact" data-ar="تواصل معي" data-en="Contact">تواصل معي</a></li>
-            </ul>
+        <!-- روابط التنقل السريعة بين أقسام البورتفوليو -->
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+          <li><a href="#about" data-ar="من أنا" data-en="About">من أنا</a></li>
+          <li><a href="#projects" data-ar="أعمالي" data-en="Projects">أعمالي</a></li>
+          <li><a href="#contact" data-ar="تواصل معي" data-en="Contact">تواصل معي</a></li>
+        </ul>
 
-                      <!-- حاوية أزرار التحكم (الوضع الليلي/النهاري + تبديل اللغة + زر قائمة الهاتف) -->
-            <div class="nav-controls">
-                <!-- زر التبديل بين الوضع الليلي والنهاري -->
-                <button id="themeToggleBtn" class="theme-btn" onclick="toggleTheme()" title="تبديل المظهر">
-                    ☀️
-                </button>
-
-                <!-- زر التبديل الفوري بين اللغة العربية والإنجليزية -->
-                <button id="langToggleBtn" class="lang-btn" onclick="toggleLanguage()">
-                    🌐 English
-                </button>
-
-                <!-- زر فتح وإغلاق القائمة على شاشات الهواتف فقط -->
-                <button id="menuToggleBtn" class="menu-btn" onclick="toggleMobileMenu()" title="القائمة">
-                    ☰
-                </button>
-            </div>
-
+        <!-- حاوية أزرار التحكم (الوضع الليلي/النهاري + تبديل اللغة + زر قائمة الهاتف) -->
+        <div class="nav-controls">
+          <button id="themeToggleBtn" class="theme-btn" onclick="toggleTheme()" title="تبديل المظهر">
+            ☀️
+          </button>
+          <button id="langToggleBtn" class="lang-btn" onclick="toggleLanguage()">
+            🌐 English
+          </button>
+          <button id="menuToggleBtn" class="menu-btn" onclick="toggleMobileMenu()" title="القائمة">
+            ☰
+          </button>
         </div>
+      </div>
     </nav>
-
 
     <!-- =========================================================
          2. قسم الترحيب الرئيسي (Hero Section)
@@ -71,7 +55,6 @@
       <div class="hero-container">
         <!-- الجانب النصي التعريفي -->
         <div class="hero-content">
-          <!-- شارة ترحيبية صغيرة -->
           <span
             class="hero-badge"
             data-ar="👋 مرحباً بك في مساحتي البرمجية"
@@ -80,30 +63,23 @@
             👋 مرحباً بك في مساحتي البرمجية
           </span>
 
-                              <!-- العنوان الرئيسي المنسق للحاسوب والهاتف -->
-                <h1 class="hero-title">
-                    <!-- السطر الأول: عبارة أنا ELAROUUI -->
-                    <span class="title-line">
-                        <span data-ar="أنا" data-en="I'm">أنا</span>
-                        <span class="html-color">ELAROUUI</span>،
-                    </span>
+          <!-- العنوان الرئيسي -->
+          <h1 class="hero-title">
+            <span class="title-line">
+              <span data-ar="أنا" data-en="I'm">أنا</span>
+              <span class="html-color">ELAROUUI</span>،
+            </span>
 
-                    <!-- حاوية تجمع الجملتين العربية والإنجليزية واحدة تحت الأخرى في المنتصف -->
-                    <span class="specialty-box">
-                        <!-- الجملة العربية للتخصص بلون CSS الأزرق -->
-                        <span class="css-color" data-ar="مطور واجهات أمامية" data-en="Web Developer">
-                            مطور واجهات أمامية
-                        </span>
-                        <!-- وسم كسر السطر لإجبار كلمة Front-End على النزول تحتها دائماً -->
-                        <br>
-                        <!-- كلمة Front-End تحتها ومتمركزة في المنتصف -->
-                        <span class="frontend-centered css-color">Front-End</span>
-                    </span>
-                </h1>
+            <span class="specialty-box">
+              <span class="css-color" data-ar="مطور واجهات أمامية" data-en="Web Developer">
+                مطور واجهات أمامية
+              </span>
+              <br />
+              <span class="frontend-centered css-color">Front-End</span>
+            </span>
+          </h1>
 
-
-
-          <!-- فقرة وصفية مختصرة عن شغفك ببناء المواقع -->
+          <!-- فقرة وصفية مختصرة -->
           <p
             class="hero-desc"
             data-ar="أقوم بتحويل الأفكار إلى مواقع ويب عصرية، سريعة، ومتجاوبة بالكامل باستخدام أحدث تقنيات الويب النظيفة."
@@ -115,7 +91,6 @@
 
           <!-- أزرار الإجراءات السريعة -->
           <div class="hero-buttons">
-            <!-- زر استعراض المشاريع بلون HTML البرتقالي -->
             <a
               href="#projects"
               class="btn btn-primary"
@@ -124,10 +99,10 @@
             >
               استعراض أعمالي
             </a>
-            <!-- زر زيارة حساب GitHub بإطار أزرق مستوحى من CSS -->
             <a
               href="https://github.com"
               target="_blank"
+              rel="noopener noreferrer"
               class="btn btn-secondary"
               data-ar="حسابي على GitHub"
               data-en="GitHub Profile"
@@ -137,219 +112,79 @@
           </div>
         </div>
 
-        <!-- الجانب البصري (بطاقة كود تفاعلية بألوان HTML & CSS) -->
-                   <!-- الجانب البصري (صورتك الشخصية + بطاقة الكود التفاعلية) -->
-            <div class="hero-visual">
-                <!-- حاوية الصورة الشخصية الدائرية بإطار HTML & CSS -->
-                <div class="profile-wrapper">
-                    <!-- صورتك الشخصية (تأكد من وجودها في مجلد images باسم profile.jpg) -->
-                    <img src="images/profile.png" alt="ELAROUUI Profile" class="profile-img">
-                </div>
+        <!-- الجانب البصري (الصورة الشخصية + بطاقة الكود) -->
+        <div class="hero-visual">
+          <div class="profile-wrapper">
+            <!-- تأكد من وجود الصورة في مجلد images باسم profile.png -->
+            <img src="images/profile.png" alt="ELAROUUI Profile" class="profile-img" />
+          </div>
 
-                <!-- صندوق يحاكي بطاقة تعريف المطور بلغة الكود -->
-                <div class="code-card-preview">
-                    <!-- شريط النقاط الثلاث أعلى نافذة الكود -->
-                    <div class="window-dots">
-                        <span class="dot red"></span>
-                        <span class="dot yellow"></span>
-                        <span class="dot green"></span>
-                    </div>
-                    <!-- نص برمجي يعرّف بمهاراتك -->
-                    <pre class="hero-code"><code><span class="html-color">&lt;developer</span> <span class="css-color">name</span>="ELAROUUI"<span class="html-color">&gt;</span>
+          <div class="code-card-preview">
+            <div class="window-dots">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <pre class="hero-code"><code><span class="html-color">&lt;developer</span> <span class="css-color">name</span>="ELAROUUI"<span class="html-color">&gt;</span>
   <span class="html-color">&lt;skills&gt;</span>
     <span class="tag-item">HTML5</span> • <span class="tag-item">CSS3</span> • <span class="tag-item">JavaScript</span>
   <span class="html-color">&lt;/skills&gt;</span>
   <span class="html-color">&lt;status&gt;</span>Ready to build!<span class="html-color">&lt;/status&gt;</span>
 <span class="html-color">&lt;/developer&gt;</span></code></pre>
-                </div>
-            </div>
           </div>
         </div>
-      </div>
+      </div> <!-- نهاية hero-container (تم حذف الوسوم الزائدة هنا) -->
     </header>
-        <!-- =========================================================
+
+    <!-- =========================================================
          3. قسم من أنا والمهارات التقنية (About & Skills Section)
          ========================================================= -->
     <section id="about" class="section">
-        <!-- حاوية توسيط وتنظيم محتوى القسم -->
-        <div class="container">
-            <!-- عنوان القسم الرئيسي ثنائي اللغة بألوان HTML و CSS -->
-            <h2 class="section-title">
-                <span class="html-color">&lt;</span>
-                <span data-ar="من أنا ومهاراتي" data-en="About Me & Skills">من أنا ومهاراتي</span>
-                <span class="css-color">/&gt;</span>
-            </h2>
+      <div class="container">
+        <h2 class="section-title">
+          <span class="html-color">&lt;</span>
+          <span data-ar="من أنا ومهاراتي" data-en="About Me & Skills">من أنا ومهاراتي</span>
+          <span class="css-color">/&gt;</span>
+        </h2>
 
-            <!-- شبكة تقسيم القسم إلى عمودين (نبذة + مهارات) -->
-            <div class="about-grid">
-                <!-- العمود الأول: بطاقة النبذة التعريفية -->
-                <div class="about-text">
-                    <!-- عنوان فرعي للنبذة -->
-                    <h3 data-ar="نبذة عني:" data-en="Who Am I:">نبذة عني:</h3>
-                    <!-- فقرة تعريفية تشرح شغفك بتطوير الويب -->
-                    <p data-ar="أنا مطور واجهات أمامية (Front-End) شغوف ببناء مواقع وتطبيقات ويب تفاعلية، نظيفة، وسريعة الاستجابة. أركز على كتابة كود منظم وقابل للتطوير مع الاهتمام بأدق تفاصيل التصميم وتجربة المستخدم." 
-                    data-en="I am a passionate Front-End Developer focused on building interactive, clean, and responsive websites. I prioritize well-structured code and attention to UI/UX details.">
-                        أنا مطور واجهات أمامية (Front-End) شغوف ببناء مواقع وتطبيقات ويب تفاعلية، نظيفة، وسريعة الاستجابة. أركز على كتابة كود منظم وقابل للتطوير مع الاهتمام بأدق تفاصيل التصميم وتجربة المستخدم.
-                    </p>
-                </div>
-
-                <!-- العمود الثاني: بطاقة المهارات التقنية -->
-                <div class="skills-box">
-                    <!-- عنوان فرعي للمهارات -->
-                    <h3 data-ar="التقنيات والأدوات التي أتقنها:" data-en="Technologies & Tools:">التقنيات والأدوات التي أتقنها:</h3>
-                    <!-- قائمة شارات المهارات -->
-                    <div class="skills-list">
-                        <!-- شارة لغة HTML5 بالبرتقالي -->
-                        <span class="skill-badge html-badge">HTML5</span>
-                        <!-- شارة لغة CSS3 بالأزرق -->
-                        <span class="skill-badge css-badge">CSS3</span>
-                        <!-- شارة لغة JavaScript بالأصفر -->
-                        <span class="skill-badge js-badge">JavaScript (ES6+)</span>
-                        <!-- شارة التصميم المتجاوب -->
-                        <span class="skill-badge">Responsive Design</span>
-                        <!-- شارة نظام Git و GitHub -->
-                        <span class="skill-badge">Git & GitHub</span>
-                        <!-- شارة سطر الأوامر -->
-                        <span class="skill-badge">Bash / Cmder</span>
-                    </div>
-                </div>
-            </div>
+        <!-- محتوى القسم (يمكنك تعديله لاحقاً) -->
+        <div class="about-content">
+          <p data-ar="مطور واجهات أمامية شغوف ببناء تجارب مستخدم سلسة وتصاميم متجاوبة." data-en="Passionate Front-End Developer building smooth user experiences and responsive designs.">
+            مطور واجهات أمامية شغوف ببناء تجارب مستخدم سلسة وتصاميم متجاوبة.
+          </p>
         </div>
+      </div>
     </section>
 
     <!-- =========================================================
-         4. قسم معرض أعمالي ومشاريعي (Projects Section)
+         4. قسم المشاريع (Projects Section)
          ========================================================= -->
     <section id="projects" class="section">
-        <!-- حاوية توسيط وتنظيم المشاريع -->
-        <div class="container">
-            <!-- عنوان قسم المشاريع ثنائي اللغة -->
-            <h2 class="section-title">
-                <span class="html-color">&lt;</span>
-                <span data-ar="أبرز أعمالي" data-en="Featured Projects">أبرز أعمالي</span>
-                <span class="css-color">/&gt;</span>
-            </h2>
-
-            <!-- شبكة عرض بطاقات المشاريع -->
-            <div class="projects-grid">
-
-                <!-- المشروع الأول: مكتبة الأكواد البرمجية -->
-                <article class="project-card">
-                    <!-- رأس البطاقة مع شارة التقنيات المستخدمة -->
-                    <div class="project-header">
-                        <span class="project-tag">HTML5 • CSS3 • JavaScript</span>
-                    </div>
-                    <!-- عنوان المشروع ثنائي اللغة -->
-                    <h3 class="project-title" data-ar="مكتبة الأكواد (Code Library ELAROUUI)" data-en="Code Library ELAROUUI">
-                        مكتبة الأكواد (Code Library ELAROUUI)
-                    </h3>
-                    <!-- وصف المشروع -->
-                    <p class="project-desc" data-ar="منصة تفاعلية تضم 21 مكوناً برمجياً وأوامر طرفية مع تلوين الأكواد بأسلوب VS Code، بحث فوري، ونسخ بضغطة زر." data-en="An interactive platform featuring 21 UI components and terminal commands with VS Code syntax highlighting, instant search, and one-click copy.">
-                        منصة تفاعلية تضم 21 مكوناً برمجياً وأوامر طرفية مع تلوين الأكواد بأسلوب VS Code، بحث فوري، ونسخ بضغطة زر.
-                    </p>
-                    <!-- أزرار المعاينة الحية والكود المصدري -->
-                    <div class="project-links">
-                        <!-- زر فتح الموقع المباشر -->
-                        <a href="https://elqahouimos-glitch.github.io/Code_Library/" target="_blank" class="btn btn-primary btn-sm" data-ar="👁️ معاينة حية" data-en="👁️ Live Demo">
-                            👁️ معاينة حية
-                        </a>
-                        <!-- زر فتح المستودع على GitHub -->
-                        <a href="https://github.com/elqahouimos-glitch/Code_Library" target="_blank" class="btn btn-secondary btn-sm" data-ar="💻 الكود المصدري" data-en="💻 Source Code">
-                            💻 الكود المصدري
-                        </a>
-                    </div>
-                                    <!-- المشروع الثالث: نظام حضور وانصراف الموظفين بالإكسل و VBA -->
-                <article class="project-card">
-                    <!-- رأس البطاقة مع شارة التقنيات المستخدمة -->
-                    <div class="project-header">
-                        <span class="project-tag">Excel • Visual Basic (VBA) • UI</span>
-                    </div>
-                    <!-- عنوان المشروع ثنائي اللغة -->
-                    <h3 class="project-title" data-ar="نظام حضور وانصراف الموظفين (Excel VBA)" data-en="Employee Attendance System (Excel VBA)">
-                        نظام حضور وانصراف الموظفين (Excel VBA)
-                    </h3>
-                    <!-- وصف المشروع ومميزاته البرمجية -->
-                    <p class="project-desc" data-ar="تطبيق إكسل تفاعلي مبرمج بلغة VBA لإدارة شؤون الموظفين وتتبع الحضور والغياب شهرياً، مزود بواجهة إدخال عصرية وحماية تلقائية لأيام العطلة الأسبوعية." data-en="An interactive Excel VBA desktop application for tracking monthly employee attendance, featuring a modern dark-themed UserForm and automated weekend cell protection.">
-                        تطبيق إكسل تفاعلي مبرمج بلغة VBA لإدارة شؤون الموظفين وتتبع الحضور والغياب شهرياً، مزود بواجهة إدخال عصرية وحماية تلقائية لأيام العطلة الأسبوعية.
-                    </p>
-                    <!-- زر الانتقال إلى المستودع وتحميل التطبيق -->
-                    <div class="project-links">
-                        <a href="https://github.com" target="_blank" class="btn btn-primary btn-sm" data-ar="📥 استعراض وتحميل التطبيق" data-en="📥 View & Download App">
-                            📥 استعراض وتحميل التطبيق
-                        </a>
-                    </div>
-                </article>
-
-                </article>
-
-                <!-- المشروع الثاني: أكاديمية العروي -->
-                <article class="project-card">
-                    <!-- رأس البطاقة مع شارة التقنيات المستخدمة -->
-                    <div class="project-header">
-                        <span class="project-tag">HTML5 • CSS3 • Responsive</span>
-                    </div>
-                    <!-- عنوان المشروع ثنائي اللغة -->
-                    <h3 class="project-title" data-ar="منصة أكاديمية العروي (Acad_Elaroui)" data-en="Acad_Elaroui Platform">
-                        منصة أكاديمية العروي (Acad_Elaroui)
-                    </h3>
-                    <!-- وصف المشروع -->
-                    <p class="project-desc" data-ar="موقع تعليمي متجاوب مصمم لتنظيم الدروس والمحتوى الأكاديمي بواجهة مستخدم بسيطة وسهلة التصفح على جميع الأجهزة." data-en="A responsive educational website designed to organize lessons and academic content with a clean, user-friendly interface across all devices.">
-                        موقع تعليمي متجاوب مصمم لتنظيم الدروس والمحتوى الأكاديمي بواجهة مستخدم بسيطة وسهلة التصفح على جميع الأجهزة.
-                    </p>
-                    <!-- روابط المعاينة والكود المصدري -->
-                    <div class="project-links">
-                        <!-- زر فتح المستودع على GitHub -->
-                        <a href="https://github.com/elqahouimos-glitch/Acad_Elaroui" target="_blank" class="btn btn-secondary btn-sm" data-ar="💻 الكود المصدري" data-en="💻 Source Code">
-                            💻 الكود المصدري
-                        </a>
-                    </div>
-                </article>
-
-            </div>
-        </div>
+      <div class="container">
+        <h2 class="section-title">
+          <span class="html-color">&lt;</span>
+          <span data-ar="أعمالي" data-en="Projects">أعمالي</span>
+          <span class="css-color">/&gt;</span>
+        </h2>
+        <!-- أضف بطاقات مشاريعك هنا -->
+      </div>
     </section>
 
     <!-- =========================================================
-         5. قسم التواصل ونموذج الرسائل وتذييل الصفحة (Contact & Footer)
+         5. قسم التواصل (Contact Section)
          ========================================================= -->
-    <section id="contact" class="section contact-section">
-        <!-- حاوية توسيط قسم التواصل -->
-        <div class="container">
-            <!-- عنوان قسم التواصل ثنائي اللغة -->
-            <h2 class="section-title">
-                <span class="html-color">&lt;</span>
-                <span data-ar="تواصل معي" data-en="Contact Me">تواصل معي</span>
-                <span class="css-color">/&gt;</span>
-            </h2>
-
-            <!-- صندوق نموذج التواصل المباشر -->
-            <div class="contact-box">
-                <!-- جملة ترحيبية للتواصل -->
-                <p class="contact-subtitle" data-ar="هل لديك مشروع، فكرة، أو فرصة عمل؟ يسعدني تواصلك معي في أي وقت." data-en="Have a project, idea, or job opportunity? Feel free to reach out anytime.">
-                    هل لديك مشروع، فكرة، أو فرصة عمل؟ يسعدني تواصلك معي في أي وقت.
-                </p>
-
-                <!-- أزرار التواصل المباشر -->
-                <div class="contact-actions">
-                    <!-- زر زيارة حساب GitHub -->
-                    <a href="https://github.com" target="_blank" class="btn btn-primary" data-ar="🐙 حسابي على GitHub" data-en="🐙 GitHub Profile">
-                        🐙 حسابي على GitHub
-                    </a>
-                </div>
-            </div>
-        </div>
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">
+          <span class="html-color">&lt;</span>
+          <span data-ar="تواصل معي" data-en="Contact">تواصل معي</span>
+          <span class="css-color">/&gt;</span>
+        </h2>
+        <!-- أضف نموذج التواصل أو روابطك هنا -->
+      </div>
     </section>
 
-    <!-- تذييل الصفحة السفلي -->
-    <footer class="footer">
-        <!-- نص حقوق الملكية ثنائي اللغة -->
-        <p class="copyright" data-ar="تم التصميم والتطوير بكل شغف بواسطة ELAROUUI © 2026" data-en="Designed & Built with passion by ELAROUUI © 2026">
-            تم التصميم والتطوير بكل شغف بواسطة ELAROUUI © 2026
-        </p>
-    </footer>
-
-
-    <!-- ربط ملف الجافاسكربت المسؤول عن تبديل اللغات -->
+    <!-- ربط ملف الجافاسكريبت لتشغيل الأزرار (تأكد من وجود ملف script.js) -->
     <script src="script.js"></script>
   </body>
 </html>
