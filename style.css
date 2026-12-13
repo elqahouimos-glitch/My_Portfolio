@@ -1177,3 +1177,34 @@ body.light-mode .code-card-preview {
         grid-template-columns: 1fr;
     }
 }
+/* تنسيق حاوية قسم من أنا ومهاراتي */
+.about-content {
+  max-width: 800px;
+  margin: 0 auto 30px auto; /* توسيط البطاقة */
+  padding: 28px;
+  background-color: rgba(255, 255, 255, 0.03); /* خلفية شفافة داكنة */
+  border: 1px solid rgba(255, 255, 255, 0.1); /* إطار خفيف */
+  border-radius: 12px;
+  text-align: center; /* توسيط النص */
+  line-height: 1.8;
+  font-size: 1.1rem;
+}
+
+/* تنسيق شبكة المهارات أسفل النبذة */
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.skill-badge {
+  padding: 8px 18px;
+  background-color: rgba(56, 189, 248, 0.1);
+  border: 1px solid #38bdf8;
+  color: #38bdf8;
+  border-radius: 20px;
+  font-size: 0.95rem;
+  font-weight: bold;
+}
