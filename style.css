@@ -1226,3 +1226,37 @@ body.light-mode .code-card-preview {
   color: #38bdf8;
   margin-bottom: 8px;
 }
+/* إصلاح تخطيط شبكة المشاريع وإزالة السكرول الداخلي */
+#projects .container {
+  max-width: 1200px !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+  overflow: visible !important;
+  height: auto !important;
+}
+
+.projects-grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)) !important;
+  gap: 24px !important;
+  width: 100% !important;
+  max-height: none !important;
+  overflow: visible !important;
+}
+
+.project-card {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
+  padding: 24px !important;
+}
+
+.project-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
