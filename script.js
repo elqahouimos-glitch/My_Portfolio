@@ -90,3 +90,31 @@ document.querySelectorAll(".nav-links a").forEach((link) => {
     menuBtn.textContent = "☰";
   });
 });
+// =========================================================
+// تشغيل زر الصعود للأعلى ونموذج التواصل
+// =========================================================
+const scrollTopBtn = document.getElementById("scrollTopBtn");
+
+window.addEventListener("scroll", () => {
+  if (window.scrollY > 300) {
+    scrollTopBtn.classList.add("show");
+  } else {
+    scrollTopBtn.classList.remove("show");
+  }
+});
+
+function scrollToTop() {
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+}
+
+const contactForm = document.getElementById("contactForm");
+if (contactForm) {
+  contactForm.addEventListener("submit", function (e) {
+    e.preventDefault();
+    alert("شكراً لتواصلك! تم استلام رسالتك بنجاح.");
+    contactForm.reset();
+  });
+}
