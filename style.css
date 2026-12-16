@@ -1344,7 +1344,7 @@ body.light-mode .code-card-preview {
    ========================================================= */
 .scroll-top-btn {
   position: fixed;
-  bottom: 25px;
+  bottom: 85px; /* تم رفعه للأعلى ليبقى فوق الفوتر بدون تغطيته */
   left: 25px;
   width: 46px;
   height: 46px;
