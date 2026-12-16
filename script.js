@@ -153,3 +153,129 @@ if (contactForm) {
     }
   });
 }
+// =========================================================
+// تشغيل محرر الأكواد التفاعلي الحي (Live Code Playground)
+// =========================================================
+const defaultHTML = `<div class="card">
+  <h2>مرحباً بك في محرر ELAROUUI 🚀</h2>
+  <p>قم بتعديل الكود في الأعلى وشاهد التغيير فوراً!</p>
+  <button id="demoBtn">اضغط للتجربة</button>
+</div>`;
+
+const defaultCSS = `body {
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: #f1f5f9;
+}
+.card {
+  background: #0f172a;
+  color: white;
+  padding: 20px 30px;
+  border-radius: 12px;
+  text-align: center;
+  border-bottom: 4px solid #f97316;
+}
+button {
+  background: #f97316;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}`;
+
+const defaultJS = `document.getElementById("demoBtn").addEventListener("click", () => {
+  alert("أهلاً بك! الكود يعمل بنجاح 🎉");
+});`;
+
+const htmlInput = document.getElementById("htmlCode");
+const cssInput = document.getElementById("cssCode");
+const jsInput = document.getElementById("jsCode");
+const previewFrame = document.getElementById("livePreview");
+const lineNumbers = document.getElementById("lineNumbers");
+
+function initPlayground() {
+  if (!htmlInput) return;
+  htmlInput.value = defaultHTML;
+  cssInput.value = defaultCSS;
+  jsInput.value = defaultJS;
+
+  [htmlInput, cssInput, jsInput].forEach((input) => {
+    input.addEventListener("input", () => {
+      updateLineNumbers(input);
+      runPlaygroundCode();
+    });
+    input.addEventListener("scroll", () => {
+      lineNumbers.scrollTop = input.scrollTop;
+    });
+  });
+
+  updateLineNumbers(htmlInput);
+  runPlaygroundCode();
+}
+
+function switchEditorTab(lang, btn) {
+  document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+  document.querySelectorAll(".code-input").forEach((t) => t.classList.remove("active"));
+
+  btn.classList.add("active");
+  const activeInput = document.getElementById(`${lang}Code`);
+  activeInput.classList.add("active");
+  updateLineNumbers(activeInput);
+}
+
+function updateLineNumbers(textarea) {
+  const lines = textarea.value.split("\n").length;
+  lineNumbers.innerHTML = Array.from({ length: lines }, (_, i) => i + 1).join("<br>");
+}
+
+function runPlaygroundCode() {
+  const fullCode = `
+    <!doctype html>
+    <html>
+      <head><style>${cssInput.value}</style></head>
+      <body>
+        ${htmlInput.value}
+        <script>${jsInput.value}<\/script>
+      </body>
+    </html>
+  `;
+  previewFrame.srcdoc = fullCode;
+}
+
+function resetPlaygroundCode() {
+  htmlInput.value = defaultHTML;
+  cssInput.value = defaultCSS;
+  jsInput.value = defaultJS;
+  const activeInput = document.querySelector(".code-input.active");
+  updateLineNumbers(activeInput);
+  runPlaygroundCode();
+}
+
+function downloadPlaygroundCode() {
+  const fullCode = `<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>ELAROUUI Playground Export</title>
+  <style>\n${cssInput.value}\n</style>
+</head>
+<body>
+${htmlInput.value}
+<script>\n${jsInput.value}\n<\/script>
+</body>
+</html>`;
+
+  const blob = new Blob([fullCode], { type: "text/html" });
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(blob);
+  link.download = "elarouui-project.html";
+  link.click();
+}
+
+initPlayground();

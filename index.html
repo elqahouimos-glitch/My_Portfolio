@@ -8,6 +8,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- عنوان الصفحة في المتصفح -->
     <title>ELAROUUI | Front-End Developer</title>
+    <!-- أيقونة التبويب في المتصفح (Favicon) -->
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://w3.org viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💻</text></svg>"
+    />
+    <!-- وصف الموقع لمحركات البحث (SEO) -->
+    <meta
+      name="description"
+      content="ELAROUUI - Front-End Web Developer Portfolio. HTML, CSS, JavaScript, React & Excel VBA Projects."
+    />
+    <meta
+      name="keywords"
+      content="ELAROUUI, Front-End Developer, Web Development, HTML, CSS, JavaScript, Portfolio"
+    />
+    <meta name="author" content="ELAROUUI" />
     <!-- ربط ملف التنسيقات الخارجي -->
     <link rel="stylesheet" href="style.css" />
   </head>
@@ -298,6 +313,99 @@
       </div>
     </section>
     <!-- =========================================================
+         قسم محرر الأكواد التفاعلي الحي (Live Code Playground)
+         ========================================================= -->
+    <section id="playground" class="section">
+      <div class="container">
+        <h2 class="section-title">
+          <span class="html-color">&lt;</span>
+          <span data-ar="جرب الكود مباشرة" data-en="Live Code Playground"
+            >جرب الكود مباشرة</span
+          >
+          <span class="css-color">/&gt;</span>
+        </h2>
+
+        <p
+          class="contact-subtitle"
+          data-ar="اكتب كود HTML و CSS و JS وشاهد النتيجة الفورية، أو حمّل ملف مشروعك."
+          data-en="Write HTML, CSS & JS code and see live results, or download your project."
+        >
+          اكتب كود HTML و CSS و JS وشاهد النتيجة الفورية، أو حمّل ملف مشروعك.
+        </p>
+
+        <div class="playground-box" dir="ltr">
+          <!-- شريط التبويبات العلوي للمحرر -->
+          <div class="editor-header">
+            <div class="editor-tabs">
+              <button
+                class="tab-btn active"
+                onclick="switchEditorTab('html', this)"
+              >
+                <span class="dot-html"></span> HTML
+              </button>
+              <button class="tab-btn" onclick="switchEditorTab('css', this)">
+                <span class="dot-css"></span> CSS
+              </button>
+              <button class="tab-btn" onclick="switchEditorTab('js', this)">
+                <span class="dot-js"></span> JS
+              </button>
+            </div>
+            <span class="editor-badge">ELAROUUI Editor</span>
+          </div>
+
+          <!-- منطقة كتابة الكود مع أرقام الأسطر -->
+          <div class="editor-body">
+            <div class="line-numbers" id="lineNumbers">1</div>
+            <textarea
+              id="htmlCode"
+              class="code-input active"
+              spellcheck="false"
+            ></textarea>
+            <textarea
+              id="cssCode"
+              class="code-input"
+              spellcheck="false"
+            ></textarea>
+            <textarea
+              id="jsCode"
+              class="code-input"
+              spellcheck="false"
+            ></textarea>
+          </div>
+
+          <!-- شريط التحكم أسفل المحرر (LIVE + Download + Reset) -->
+          <div class="editor-toolbar">
+            <div class="live-indicator">
+              <span>LIVE</span>
+              <span class="live-dot"></span>
+            </div>
+            <div class="toolbar-actions">
+              <button
+                type="button"
+                class="tool-btn"
+                onclick="downloadPlaygroundCode()"
+              >
+                📥 Download
+              </button>
+              <button
+                type="button"
+                class="tool-btn"
+                onclick="resetPlaygroundCode()"
+              >
+                ↻ Reset
+              </button>
+            </div>
+          </div>
+
+          <!-- شاشة المعاينة الفورية للنتيجة -->
+          <div class="preview-container">
+            <iframe id="livePreview" title="Live Output"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
          5. قسم التواصل (Contact Section)
          ========================================================= -->
     <section id="contact" class="section">
@@ -342,7 +450,7 @@
               </div>
             </a>
           </div>
-        <!-- نموذج إرسال رسالة مرتبط بـ Formspree -->
+          <!-- نموذج إرسال رسالة مرتبط بـ Formspree -->
           <form class="contact-form" id="contactForm" method="POST">
             <div class="form-group">
               <input
@@ -371,12 +479,20 @@
                 placeholder="اكتب رسالتك هنا... / Write your message here..."
               ></textarea>
             </div>
-            <button type="submit" id="submitContactBtn" class="btn btn-primary" data-ar="إرسال الرسالة 🚀" data-en="Send Message 🚀">
+            <button
+              type="submit"
+              id="submitContactBtn"
+              class="btn btn-primary"
+              data-ar="إرسال الرسالة 🚀"
+              data-en="Send Message 🚀"
+            >
               إرسال الرسالة 🚀
             </button>
-            <p id="formStatus" style="margin-top: 10px; font-size: 0.9rem; text-align: center;"></p>
+            <p
+              id="formStatus"
+              style="margin-top: 10px; font-size: 0.9rem; text-align: center"
+            ></p>
           </form>
-
         </div>
       </div>
     </section>
@@ -390,7 +506,25 @@
     >
       ⬆️
     </button>
-
+    <!-- =========================================================
+         تذييل الصفحة (Footer)
+         ========================================================= -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <a href="#" class="nav-logo">
+          <span class="html-color">&lt;</span>ELAROUUI<span class="css-color">/&gt;</span>
+        </a>
+        <p data-ar="© 2026 جميع الحقوق محفوظة — تم التطوير بواسطة ELAROUUI" data-en="© 2026 All Rights Reserved — Developed by ELAROUUI">
+          © 2026 جميع الحقوق محفوظة — تم التطوير بواسطة ELAROUUI
+        </p>
+        <div class="footer-links">
+          <a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+          <a href="#projects" data-ar="أعمالي" data-en="Projects">أعمالي</a>
+          <a href="#playground" data-ar="المحرر" data-en="Playground">المحرر</a>
+          <a href="#contact" data-ar="تواصل" data-en="Contact">تواصل</a>
+        </div>
+      </div>
+    </footer>
     <!-- ربط ملف الجافاسكريبت -->
     <script src="script.js"></script>
   </body>
