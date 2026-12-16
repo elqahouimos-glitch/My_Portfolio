@@ -342,12 +342,12 @@
               </div>
             </a>
           </div>
-
-          <!-- نموذج إرسال رسالة -->
-          <form class="contact-form" id="contactForm">
+        <!-- نموذج إرسال رسالة مرتبط بـ Formspree -->
+          <form class="contact-form" id="contactForm" method="POST">
             <div class="form-group">
               <input
                 type="text"
+                name="name"
                 id="senderName"
                 required
                 placeholder="الاسم الكامل / Full Name"
@@ -356,6 +356,7 @@
             <div class="form-group">
               <input
                 type="email"
+                name="email"
                 id="senderEmail"
                 required
                 placeholder="البريد الإلكتروني / Email Address"
@@ -363,21 +364,19 @@
             </div>
             <div class="form-group">
               <textarea
+                name="message"
                 id="senderMessage"
                 rows="4"
                 required
                 placeholder="اكتب رسالتك هنا... / Write your message here..."
               ></textarea>
             </div>
-            <button
-              type="submit"
-              class="btn btn-primary"
-              data-ar="إرسال الرسالة 🚀"
-              data-en="Send Message 🚀"
-            >
+            <button type="submit" id="submitContactBtn" class="btn btn-primary" data-ar="إرسال الرسالة 🚀" data-en="Send Message 🚀">
               إرسال الرسالة 🚀
             </button>
+            <p id="formStatus" style="margin-top: 10px; font-size: 0.9rem; text-align: center;"></p>
           </form>
+
         </div>
       </div>
     </section>

@@ -110,11 +110,46 @@ function scrollToTop() {
   });
 }
 
+// =========================================================
+// إرسال نموذج التواصل عبر Formspree بدون مغادرة الصفحة
+// =========================================================
 const contactForm = document.getElementById("contactForm");
+const formStatus = document.getElementById("formStatus");
+const submitBtn = document.getElementById("submitContactBtn");
+
 if (contactForm) {
-  contactForm.addEventListener("submit", function (e) {
+  contactForm.addEventListener("submit", async function (e) {
     e.preventDefault();
-    alert("شكراً لتواصلك! تم استلام رسالتك بنجاح.");
-    contactForm.reset();
+
+    const formId = "moewlnoq";
+    const endpoint = "https://" + "formspree" + ".io/f/" + formId;
+
+    submitBtn.disabled = true;
+    formStatus.style.color = "#38bdf8";
+    formStatus.textContent = "جاري الإرسال... / Sending...";
+
+    try {
+      const response = await fetch(endpoint, {
+        method: "POST",
+        body: new FormData(contactForm),
+        headers: {
+          Accept: "application/json"
+        }
+      });
+
+      if (response.ok) {
+        formStatus.style.color = "#10b981";
+        formStatus.textContent = "✅ تم إرسال رسالتك بنجاح! سأرد عليك قريباً. / Message sent successfully!";
+        contactForm.reset();
+      } else {
+        formStatus.style.color = "#ef4444";
+        formStatus.textContent = "❌ حدث خطأ أثناء الإرسال، حاول مرة أخرى.";
+      }
+    } catch (error) {
+      formStatus.style.color = "#ef4444";
+      formStatus.textContent = "❌ تعذر الاتصال بالخادم، تحقق من الإنترنت.";
+    } finally {
+      submitBtn.disabled = false;
+    }
   });
 }
