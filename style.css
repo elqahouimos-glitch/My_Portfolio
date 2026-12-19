@@ -1344,22 +1344,23 @@ body.light-mode .code-card-preview {
    ========================================================= */
 .scroll-top-btn {
   position: fixed;
-  bottom: 85px; /* تم رفعه للأعلى ليبقى فوق الفوتر بدون تغطيته */
+  bottom: 85px;
   left: 25px;
   width: 46px;
   height: 46px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #f97316, #38bdf8);
-  color: #fff;
+  background-color: #f97316; /* برتقالي موحد */
+  color: #ffffff; /* سهم أبيض ناصع */
   border: none;
   font-size: 1.2rem;
+  font-weight: bold;
   cursor: pointer;
   display: none;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 4px 15px rgba(249, 115, 22, 0.4);
+  box-shadow: 0 4px 15px rgba(249, 115, 22, 0.45);
   z-index: 999;
-  transition: transform 0.2s ease;
+  transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
 .scroll-top-btn.show {
@@ -1367,26 +1368,10 @@ body.light-mode .code-card-preview {
 }
 
 .scroll-top-btn:hover {
+  background-color: #ea580c;
   transform: translateY(-4px);
 }
 
-/* تلوين شريط التمرير الجانبي للمتصفح */
-::-webkit-scrollbar {
-  width: 8px;
-}
-
-::-webkit-scrollbar-track {
-  background: #0f172a;
-}
-
-::-webkit-scrollbar-thumb {
-  background: #334155;
-  border-radius: 4px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: #f97316;
-}
 /* =========================================================
    تنسيق محرر الأكواد التفاعلي (Live Code Playground)
    ========================================================= */
