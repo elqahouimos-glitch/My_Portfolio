@@ -1349,8 +1349,8 @@ body.light-mode .code-card-preview {
   width: 46px;
   height: 46px;
   border-radius: 50%;
-  background-color: #f97316; /* برتقالي موحد */
-  color: #ffffff; /* سهم أبيض ناصع */
+  background-color: #f97316;
+  color: #ffffff;
   border: none;
   font-size: 1.2rem;
   font-weight: bold;
